@@ -64,21 +64,11 @@ A real-time multiplayer social deduction game featuring multiple game modes, pri
 | [TypeScript](https://www.typescriptlang.org/)   | Type-safe JavaScript        | 5.0+    |
 | [Vite](https://vitejs.dev/)                     | Build tool & dev server     | Latest  |
 | [Tailwind CSS](https://tailwindcss.com/)        | Utility-first CSS framework | Latest  |
-| [Zustand](https://zustand-demo.pmnd.rs/)        | State management            | Latest  |
+| [Redux Toolkit](https://zustand-demo.pmnd.rs/)  | State management            | Latest  |
 | [React Router](https://reactrouter.com/)        | Client-side routing         | v6      |
 | [Socket.IO](https://socket.io/)                 | Real-time communication     | Latest  |
 | [React Hook Form](https://react-hook-form.com/) | Form handling               | Latest  |
 | [Zod](https://zod.dev/)                         | Schema validation           | Latest  |
-
-### **Development & Deployment**
-
-| Technology                                         | Purpose                       |
-| -------------------------------------------------- | ----------------------------- |
-| [Docker](https://www.docker.com/)                  | Containerization              |
-| [Docker Compose](https://docs.docker.com/compose/) | Local development environment |
-| [ESLint](https://eslint.org/)                      | Code linting                  |
-| [Prettier](https://prettier.io/)                   | Code formatting               |
-| [Vitest](https://vitest.dev/)                      | Testing framework             |
 
 ---
 
@@ -348,12 +338,6 @@ FRONTEND_URL=http://localhost:5173
 
 ---
 
-## 📝 **License**
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
 ## 🙏 **Acknowledgments**
 
 - [Fiber](https://gofiber.io/) for the excellent Go web framework
@@ -361,39 +345,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [Tailwind CSS](https://tailwindcss.com/) for beautiful styling utilities
 - [Socket.IO](https://socket.io/) for seamless real-time communication
 - The open-source community for amazing tools and libraries
-
----
-
-## 📞 **Support**
-
-- **Issues**: [GitHub Issues](https://github.com/yourusername/social-deduction-game/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/yourusername/social-deduction-game/discussions)
-- **Email**: support@yourgame.com
-
----
-
-## 🗺️ **Roadmap**
-
-### **Version 1.0** ✅
-
-- [x] Four core game modes
-- [x] Real-time multiplayer
-- [x] User authentication
-- [x] Private rooms
-
-### **Version 1.1** 🚧
-
-- [ ] Friend system
-- [ ] Leaderboards
-- [ ] Custom word sets
-- [ ] Mobile app
-
-### **Version 2.0** 📋
-
-- [ ] Tournament mode
-- [ ] Spectator mode
-- [ ] Voice chat integration
-- [ ] Advanced analytics
 
 ---
 
